@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_layout_more_info_sections",
+  "info": {
+    "displayName": "More Info Section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "callToActionLabel": {
+      "type": "string"
+    },
+    "callToActionUrl": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

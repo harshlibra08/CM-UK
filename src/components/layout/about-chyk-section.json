@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_layout_about_chyk_sections",
+  "info": {
+    "displayName": "About Chyk Section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "Subheading": {
+      "type": "blocks"
+    },
+    "content": {
+      "type": "blocks",
+      "required": true
+    }
+  },
+  "config": {}
+}

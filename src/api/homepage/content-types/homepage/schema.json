@@ -1,0 +1,49 @@
+{
+  "kind": "singleType",
+  "collectionName": "homepages",
+  "info": {
+    "singularName": "homepage",
+    "pluralName": "homepages",
+    "displayName": "Homepage"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": false
+    }
+  },
+  "attributes": {
+    "heroSection": {
+      "type": "component",
+      "component": "layout.hero-section",
+      "repeatable": false
+    },
+    "aboutChykSection": {
+      "type": "component",
+      "component": "layout.about-chyk-section",
+      "repeatable": false
+    },
+    "chykExistSection": {
+      "type": "component",
+      "component": "layout.chyk-exist-section",
+      "repeatable": false
+    },
+    "chykLearnSection": {
+      "type": "component",
+      "component": "layout.chyk-learn-section",
+      "repeatable": false
+    },
+    "upcomingClassesHeader": {
+      "type": "component",
+      "component": "layout.upcoming-classes-header",
+      "repeatable": false
+    },
+    "moreInfoSection": {
+      "type": "component",
+      "component": "layout.more-info-section",
+      "repeatable": false
+    }
+  }
+}

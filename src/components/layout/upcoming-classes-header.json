@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_layout_upcoming_classes_headers",
+  "info": {
+    "displayName": "Upcoming Classes Header"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

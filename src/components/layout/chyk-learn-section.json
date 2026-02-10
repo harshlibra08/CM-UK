@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_layout_chyk_learn_sections",
+  "info": {
+    "displayName": "Chyk Learn Section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "content": {
+      "type": "blocks",
+      "required": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}
